@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is intentionally simple and optimized for release notes and repository readers.
 
-## [Unreleased]
+## [1.1.1] - 2026-12-22
 
 ### Changed
 

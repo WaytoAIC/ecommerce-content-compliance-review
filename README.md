@@ -47,7 +47,7 @@ curl -fsSL https://raw.githubusercontent.com/WaytoAIC/ecommerce-content-complian
 
 ```bash
 # Version-pinned
-curl -fsSL https://raw.githubusercontent.com/WaytoAIC/ecommerce-content-compliance-review/v1.1.0/install.sh | bash -s -- --target codex --ref v1.1.0 --repo WaytoAIC/ecommerce-content-compliance-review
+curl -fsSL https://raw.githubusercontent.com/WaytoAIC/ecommerce-content-compliance-review/v1.1.1/install.sh | bash -s -- --target codex --ref v1.1.1 --repo WaytoAIC/ecommerce-content-compliance-review
 ```
 
 复制即用。安装后重启 Codex / OpenClaw。
