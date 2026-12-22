@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is intentionally simple and optimized for release notes and repository readers.
 
+## [Unreleased]
+
+### Changed
+
+- SellerSprite is no longer a fallback for word-mark checks. Its old interface stopped on 2026-12-08 and the
+  new one has no trademark lookup. There is no replacement for this step yet: without TroHub or 睿观, search
+  the official trademark registers by hand. `scripts/detect_capabilities.py` now reports this channel as
+  unavailable.
+
 ## [1.1.0] - 2026-10-14
 
 ### Changed
